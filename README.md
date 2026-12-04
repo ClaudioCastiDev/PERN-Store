@@ -88,4 +88,4 @@ React · Vite · Node.js · Express · PostgreSQL · Docker · Amazon EKS · Ama
 
 ## Autor
 
-Claudio Castillo — Evaluación Final Transversal, Introducción a Herramientas DevOps
+Claudio Castillo · [GitHub](https://github.com/ClaudioCastiDev) · [LinkedIn](https://www.linkedin.com/in/claudiocastilloh)
